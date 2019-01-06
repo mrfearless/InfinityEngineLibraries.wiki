@@ -3,7 +3,6 @@
 ## BIF v1
 
 <details><summary><b>Header v1.0</b></summary>
-
 | Offset | Size | Type  | Description           |
 | :----- | ---- | ----- | --------------------- |
 | 0      | 4    | CHAR  | Signature 'BIFF'      |
