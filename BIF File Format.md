@@ -1,8 +1,9 @@
 # BIF File Format
 
-## BIF v1
+<details><summary markdown="span">## BIF v1</summary>
 
-<details><summary><b>Header v1.0</b></summary>
+**Header v1.0**
+
 | Offset | Size | Type  | Description           |
 | :----- | ---- | ----- | --------------------- |
 | 0      | 4    | CHAR  | Signature 'BIFF'      |
@@ -10,9 +11,8 @@
 | 8      | 4    | DWORD | Number of FileEntries |
 | 12     | 4    | DWORD | Number of TileEntries |
 | 16     | 4    | DWORD | Offset to FileEntries |
-</details>
 
-<details><summary markdown="span"><b>FileEntries v1.0</b></summary>
+**FileEntries v1.0**
 
 | Offset | Size | Type  | Description     |
 | :----- | ---- | ----- | --------------- |
@@ -28,9 +28,7 @@
 - bits 19-14: tileset index 
 - bits 13- 0: non-tileset file index ( 12 bit value, that matches the value used in the BIF file)
 
-</details>
-
-<details><summary markdown="span"><b>TileEntries v1.0</b></summary>
+**TileEntries v1.0**
 
 | Offset | Size | Type  | Description     |
 | ------ | ---- | ----- | --------------- |
