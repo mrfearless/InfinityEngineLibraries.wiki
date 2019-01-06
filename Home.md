@@ -1,1 +1,3 @@
-Welcome to the InfinityEngineLibraries wiki!
+# Infinity Engine Libraries Wiki
+
+[BIF File Format](BIF)
