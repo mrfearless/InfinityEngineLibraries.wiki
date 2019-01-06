@@ -5,7 +5,7 @@
 <details><summary markdown="span"><b>Header v1.0</b></summary>
 
 | Offset | Size | Type  | Description           |
-| ------ | ---- | ----- | --------------------- |
+| :----- | ---- | ----- | --------------------- |
 | 0      | 4    | CHAR  | Signature 'BIFF'      |
 | 4      | 4    | CHAR  | Version 'V1  '        |
 | 8      | 4    | DWORD | Number of FileEntries |
@@ -16,7 +16,7 @@
 <details><summary markdown="span"><b>FileEntries v1.0</b></summary>
 
 | Offset | Size | Type  | Description     |
-| ------ | ---- | ----- | --------------- |
+| :----- | ---- | ----- | --------------- |
 | 0      | 4    | DWORD | ResourceLocator |
 | 4      | 4    | DWORD | ResourceOffset  |
 | 8      | 4    | DWORD | ResourceSize    |
@@ -49,7 +49,7 @@
 <details><summary markdown="span"><b>Header v1.1</b></summary>
 
 | Offset | Size | Type  | Description           |
-| ------ | ---- | ----- | --------------------- |
+| :----- | ---- | ----- | --------------------- |
 | 0      | 4    | CHAR  | Signature 'BIFF'      |
 | 4      | 4    | CHAR  | Version 'V1.1'        |
 | 8      | 4    | DWORD | Number of FileEntries |
@@ -61,7 +61,7 @@
 <details><summary markdown="span"><b>FileEntries v1.1</b></summary>
 
 | Offset | Size | Type  | Description     |
-| ------ | ---- | ----- | --------------- |
+| :----- | ---- | ----- | --------------- |
 | 0      | 4    | DWORD | ResourceLocator |
 | 4      | 4    | DWORD | ResourceOffset  |
 | 8      | 4    | DWORD | ResourceSize    |
