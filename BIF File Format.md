@@ -1,8 +1,8 @@
 # BIF File Format
 
-## BIF v1
+## BIFF v1
 
-**Header v1.0**
+**BIFF Header v1**
 
 | Offset | Size | Type  | Description           |
 | ------ | ---- | ----- | --------------------- |
@@ -13,7 +13,7 @@
 | 16     | 4    | DWORD | Offset to FileEntries |
 
 
-**FileEntries v1.0**
+**BIFF FileEntries v1**
 
 | Offset | Size | Type  | Description     |
 | ------ | ---- | ----- | --------------- |
@@ -29,7 +29,7 @@
 - bits 19-14: tileset index 
 - bits 13- 0: non-tileset file index ( 12 bit value, that matches the value used in the BIF file)
 
-**TileEntries v1.0**
+**BIFF TileEntries v1**
 
 | Offset | Size | Type  | Description     |
 | ------ | ---- | ----- | --------------- |
@@ -41,9 +41,41 @@
 | 18     | 2    | WORD  | Unknown         |
 
 
-## BIF v1.1
+## BIF_ v1 (Compressed)
 
-**Header v1.1**
+**BIF_ Header v1**
+
+| Offset                | Size | Type  | Description               |
+| --------------------- | ---- | ----- | ------------------------- |
+| 0                     | 4    | CHAR  | Signature 'BIF '          |
+| 4                     | 4    | CHAR  | Version 'V1  '            |
+| 8                     | 4    | DWORD | Filename Length *1        |
+| 12                    | *1   | CHAR  | Filename                  |
+| 16 + SIZEOF(Filename) | 4    | DWORD | Uncompressed Data Length  |
+| 20+ SIZEOF(Filename)  | 4    | DWORD | Compressed Data Length *2 |
+| 24+ SIZEOF(Filename)  | *2   | BYTE  | Compressed Data           |
+
+## BIFC v1.0 (Compressed Blocks)
+
+**BIFC Header v1.0**
+
+| Offset | Size | Type  | Description            |
+| ------ | ---- | ----- | ---------------------- |
+| 0      | 4    | CHAR  | Signature 'BIFC'       |
+| 4      | 4    | CHAR  | Version 'V1.0'         |
+| 8      | 4    | DWORD | Uncompressed BIFF size |
+
+**BIFC Block v1.0**
+
+| Offset | Size | Type  | Description              |
+| ------ | ---- | ----- | ------------------------ |
+| 0      | 4    | DWORD | Uncompressed Block Size  |
+| 4      | 4    | DWORD | Compressed Block Size *1 |
+| 8      | *1   | BYTE  | Compressed Data          |
+
+## BIFF v1.1
+
+**BIFF Header v1.1**
 
 | Offset | Size | Type  | Description           |
 | ------ | ---- | ----- | --------------------- |
@@ -53,7 +85,7 @@
 | 12     | 4    | DWORD | NULL                  |
 | 16     | 4    | DWORD | Offset to FileEntries |
 
-**FileEntries v1.1**
+**BIFF FileEntries v1.1**
 
 | Offset | Size | Type  | Description     |
 | ------ | ---- | ----- | --------------- |
